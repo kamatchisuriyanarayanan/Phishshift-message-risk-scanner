@@ -1,0 +1,2 @@
+dataset_source,generation_method,total_records,phishing_records,legitimate_records,created_date,safety_note
+Locally generated synthetic messages,Python templates with controlled wording variations,400,200,200,2026-12-15,"No real credentials, personal data or active URLs included"

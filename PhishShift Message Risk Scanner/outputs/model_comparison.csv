@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,False_Positive_Rate
+Rule-Based,0.47368421052631576,0.0,0.0,0.0,0.0
+Logistic Regression,1.0,1.0,1.0,1.0,0.0
+Multinomial Naive Bayes,1.0,1.0,1.0,1.0,0.0
